@@ -1,3 +1,5 @@
+<img width="440" height="956" alt="Home screen · Plum editorial" src="https://github.com/user-attachments/assets/ef678220-e0c1-45ae-9d0c-6d50f07f3fa5" />
+
 # Week2_Planning_the_UI_Completed_Tasks_BW
 
 Community link:
